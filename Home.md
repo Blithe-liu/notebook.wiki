@@ -8,6 +8,6 @@ Welcome to the notebook wiki!
 
 ### Redis
 
-### python
+### Python
 
 ### Linux
